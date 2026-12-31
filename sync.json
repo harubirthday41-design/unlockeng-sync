@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:43:00+09:00",
+  "updatedAt": "2026-12-31T19:45:00+09:00",
   "wrongWords": [
     "federal",
     "industrious",
@@ -12,7 +12,10 @@
     "piecemeal",
     "unfold",
     "fairly",
-    "inhibit"
+    "inhibit",
+    "prompting",
+    "retrieval",
+    "essentially"
   ],
   "wrongPhrases": [
     "turn out to be",
@@ -141,6 +144,89 @@
       ],
       "hint": "동사 · fold(접다)의 반대!",
       "source": "english-mate"
+    },
+    {
+      "word": "prompting",
+      "meaning": "힌트 주기, 자극",
+      "accept": [
+        "힌트 주기",
+        "힌트",
+        "자극",
+        "촉구"
+      ],
+      "hint": "명사 · 형용사 prompt(신속한)와 헷갈리지 않기! (without prompting = 힌트 없이)",
+      "source": "english-mate-2506-29"
+    },
+    {
+      "word": "retrieval",
+      "meaning": "불러오기, 회상",
+      "accept": [
+        "불러오기",
+        "회상",
+        "인출",
+        "꺼내기"
+      ],
+      "hint": "명사 · 기억에서 꺼내 오는 행위",
+      "source": "english-mate-2506-29"
+    },
+    {
+      "word": "provided",
+      "meaning": "만약 ~라면",
+      "accept": [
+        "만약 ~라면",
+        "만약라면",
+        "~라면",
+        "~라는 조건이라면"
+      ],
+      "hint": "접속사 · provided (that) + 절 = if",
+      "source": "english-mate-2506-29"
+    },
+    {
+      "word": "regime",
+      "meaning": "양식, 체제",
+      "accept": [
+        "양식",
+        "체제",
+        "방식",
+        "제도"
+      ],
+      "hint": "명사 · previous regimes = 이전 양식들",
+      "source": "english-mate-2506-36"
+    },
+    {
+      "word": "scrubby",
+      "meaning": "관목이 우거진",
+      "accept": [
+        "관목이 우거진",
+        "우거진",
+        "관목의",
+        "덤불 우거진"
+      ],
+      "hint": "형용사 · scrub(관목 숲) + -y",
+      "source": "english-mate-2506-36"
+    },
+    {
+      "word": "recolonize",
+      "meaning": "다시 대량 서식하다",
+      "accept": [
+        "다시 대량 서식하다",
+        "다시 서식하다",
+        "재정착하다",
+        "다시 군집화하다"
+      ],
+      "hint": "동사 · re-(다시) + colonize(서식하다)",
+      "source": "english-mate-2506-36"
+    },
+    {
+      "word": "essentially",
+      "meaning": "본질적으로",
+      "accept": [
+        "본질적으로",
+        "근본적으로",
+        "사실상"
+      ],
+      "hint": "부사 · especially(특히)와 구분하기!",
+      "source": "english-mate-2506-36"
     }
   ],
   "extraPhrases": [
@@ -275,6 +361,198 @@
             ],
             [
               "시도"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sync_p03",
+      "phrase": "far from",
+      "meaning": "~하기는커녕, 결코 ~이 아닌",
+      "grammar": "전치사구 「결코 ~이 아닌, ~하기는커녕」 + 명사 / 동명사(-ing)",
+      "examples": [
+        {
+          "en": "Difficulty, far from being a barrier to learning, often helps you remember longer.",
+          "ko": "어려움은 배움의 장애물이 되기는커녕, 종종 더 오래 기억하도록 도와준다.",
+          "keyGroups": [
+            [
+              "어려움",
+              "난도"
+            ],
+            [
+              "장애물",
+              "장벽"
+            ],
+            [
+              "되기는커녕",
+              "아니라",
+              "결코"
+            ],
+            [
+              "기억",
+              "도와"
+            ]
+          ]
+        },
+        {
+          "en": "The task is far from finished, so we still need two more hours.",
+          "ko": "그 과제는 끝나기는커녕 아직 두 시간이 더 필요하다.",
+          "keyGroups": [
+            [
+              "과제",
+              "일"
+            ],
+            [
+              "끝나",
+              "완료"
+            ],
+            [
+              "커녕",
+              "아니",
+              "멀었"
+            ],
+            [
+              "두 시간",
+              "더 필요"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sync_p04",
+      "phrase": "barrier to",
+      "meaning": "~에 대한 장애물",
+      "grammar": "전치사 to + 명사/동명사(-ing)! (to부정사 동사원형 X)",
+      "examples": [
+        {
+          "en": "Fear of mistakes can be a major barrier to making real progress.",
+          "ko": "실수에 대한 두려움은 진짜 발전을 이루는 데 큰 장애물이 될 수 있다.",
+          "keyGroups": [
+            [
+              "실수",
+              "두려움"
+            ],
+            [
+              "발전",
+              "진전",
+              "성장"
+            ],
+            [
+              "장애물",
+              "장벽"
+            ]
+          ]
+        },
+        {
+          "en": "Lack of sleep is a serious barrier to staying focused in class.",
+          "ko": "수면 부족은 수업 중에 집중을 유지하는 데 심각한 장애물이다.",
+          "keyGroups": [
+            [
+              "수면 부족",
+              "잠"
+            ],
+            [
+              "집중",
+              "유지"
+            ],
+            [
+              "장애물",
+              "장벽"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sync_p05",
+      "phrase": "make O work",
+      "meaning": "O가 효과를 발휘하게 하다",
+      "grammar": "사역동사 make + O + 동사원형(work = 효과가 있다, 작동하다)",
+      "examples": [
+        {
+          "en": "Regular self-testing helps make retrieval work over the long term.",
+          "ko": "규칙적인 자가 시험은 불러오기가 장기적으로 효과를 발휘하게 하는 데 도움이 된다.",
+          "keyGroups": [
+            [
+              "불러오기",
+              "회상"
+            ],
+            [
+              "효과",
+              "작동"
+            ],
+            [
+              "장기적",
+              "오래"
+            ]
+          ]
+        },
+        {
+          "en": "Simple routines make the study plan work even on busy days.",
+          "ko": "간단한 루틴은 바쁜 날에도 공부 계획이 잘 돌아가게(효과를 발휘하게) 해 준다.",
+          "keyGroups": [
+            [
+              "루틴",
+              "간단"
+            ],
+            [
+              "계획",
+              "공부"
+            ],
+            [
+              "효과",
+              "작동",
+              "돌아가"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sync_p06",
+      "phrase": "be succeeded by",
+      "meaning": "~에 의해 뒤이어지다",
+      "grammar": "수동태 「B가 뒤를 잇다」 (succeed = 뒤를 잇다, 성공하다 X!)",
+      "examples": [
+        {
+          "en": "The grasses were soon succeeded by woody plants and shrubs.",
+          "ko": "그 풀들은 곧 목본성 식물과 관목에 의해 뒤이어졌다.",
+          "keyGroups": [
+            [
+              "풀"
+            ],
+            [
+              "곧"
+            ],
+            [
+              "목본",
+              "나무",
+              "관목"
+            ],
+            [
+              "뒤이",
+              "이어졌"
+            ]
+          ]
+        },
+        {
+          "en": "The old policy was succeeded by a stricter environmental rule.",
+          "ko": "옛 정책은 더 엄격한 환경 규칙에 의해 뒤이어졌다.",
+          "keyGroups": [
+            [
+              "정책"
+            ],
+            [
+              "엄격",
+              "환경",
+              "규칙"
+            ],
+            [
+              "뒤이",
+              "이어졌",
+              "바뀌"
             ]
           ]
         }
