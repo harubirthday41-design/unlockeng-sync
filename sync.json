@@ -1,0 +1,271 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T13:35:00+09:00",
+  "wrongWords": [
+    "federal",
+    "industrious",
+    "gorgeous",
+    "souvenir",
+    "stationery",
+    "innocent",
+    "compound",
+    "piecemeal",
+    "unfold",
+    "fairly",
+    "inhibit"
+  ],
+  "wrongPhrases": [
+    "turn out to be",
+    "It is ~ that",
+    "be meant to",
+    "which I believe are",
+    "doesn't have to"
+  ],
+  "extraVocab": [
+    {
+      "word": "sociosemantic",
+      "meaning": "사회의미론적인",
+      "accept": [
+        "사회의미론적인",
+        "사회의미론적",
+        "사회 의미론"
+      ],
+      "hint": "형용사 · socio(사회) + semantic(의미론적인)",
+      "source": "english-mate"
+    },
+    {
+      "word": "sumptuary",
+      "meaning": "사치 금지의, 소비 규제의",
+      "accept": [
+        "사치 금지",
+        "사치금지",
+        "소비 규제",
+        "사치를 제한"
+      ],
+      "hint": "형용사 · sumptuary laws = 사치 금지법",
+      "source": "english-mate"
+    },
+    {
+      "word": "encoding",
+      "meaning": "부호화, 기호화",
+      "accept": [
+        "부호화",
+        "기호화",
+        "암호화"
+      ],
+      "hint": "명사 · 정보를 기호로 바꾸는 것",
+      "source": "english-mate"
+    },
+    {
+      "word": "affective",
+      "meaning": "정서적인, 감정적인",
+      "accept": [
+        "정서적인",
+        "감정적인",
+        "정서적",
+        "감정적"
+      ],
+      "hint": "형용사 · effective(효과적인)와 구별!",
+      "source": "english-mate"
+    },
+    {
+      "word": "finer",
+      "meaning": "더 미세한, 더 정교한",
+      "accept": [
+        "더 미세한",
+        "미세한",
+        "더 정교한",
+        "정교한",
+        "세밀한",
+        "훌륭한"
+      ],
+      "hint": "형용사 비교급 · fine의 비교급",
+      "source": "english-mate"
+    },
+    {
+      "word": "neutral",
+      "meaning": "중립적인",
+      "accept": [
+        "중립적인",
+        "중립적",
+        "중립"
+      ],
+      "hint": "형용사 · 어느 쪽에도 치우치지 않는",
+      "source": "english-mate"
+    },
+    {
+      "word": "anecdotal",
+      "meaning": "일화적인, 개인 경험담에 근거한",
+      "accept": [
+        "일화적인",
+        "일화적",
+        "일화",
+        "경험담"
+      ],
+      "hint": "형용사 · 통계·실험의 반대 느낌",
+      "source": "english-mate"
+    },
+    {
+      "word": "commonalities",
+      "meaning": "공통점",
+      "accept": [
+        "공통점",
+        "공통된 점",
+        "공통성"
+      ],
+      "hint": "명사 복수형 · common(공통의)",
+      "source": "english-mate"
+    },
+    {
+      "word": "piecemeal",
+      "meaning": "단편적인, 조금씩의",
+      "accept": [
+        "단편적인",
+        "단편적",
+        "조금씩",
+        "조각조각",
+        "부분적인"
+      ],
+      "hint": "형용사/부사 · peaceful(평화로운)과 구별!",
+      "source": "english-mate"
+    }
+  ],
+  "extraPhrases": [
+    {
+      "id": "sync_p01",
+      "phrase": "with regard to",
+      "meaning": "~에 관하여, ~에 관해서",
+      "grammar": "전치사구 「~에 관하여」 = regarding, as to",
+      "examples": [
+        {
+          "en": "With regard to sleep habits, the study attempts to model how students stay focused.",
+          "ko": "수면 습관에 관해서, 그 연구는 학생들이 어떻게 집중을 유지하는지 모형화하려고 시도한다.",
+          "keyGroups": [
+            [
+              "수면",
+              "잠"
+            ],
+            [
+              "습관"
+            ],
+            [
+              "연구"
+            ],
+            [
+              "모형",
+              "모델"
+            ],
+            [
+              "집중",
+              "유지"
+            ]
+          ]
+        },
+        {
+          "en": "With regard to exam preparation, short daily checks often outperform long cramming sessions.",
+          "ko": "시험 준비에 관해서, 짧은 매일의 점검이 긴 벼락치기보다 더 나은 성과를 내는 경우가 많다.",
+          "keyGroups": [
+            [
+              "시험",
+              "준비"
+            ],
+            [
+              "짧은",
+              "매일",
+              "점검"
+            ],
+            [
+              "벼락치기",
+              "긴"
+            ],
+            [
+              "성과",
+              "낫다",
+              "뛰어나",
+              "효과"
+            ]
+          ]
+        },
+        {
+          "en": "With regard to the new club policy, members raised several practical questions.",
+          "ko": "새 동아리 방침에 관해서, 부원들은 몇 가지 실용적인 질문을 제기했다.",
+          "keyGroups": [
+            [
+              "동아리",
+              "정책",
+              "방침"
+            ],
+            [
+              "부원",
+              "회원",
+              "멤버"
+            ],
+            [
+              "실용"
+            ],
+            [
+              "질문",
+              "제기",
+              "던졌"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sync_p02",
+      "phrase": "attempt to",
+      "meaning": "~하려고 시도하다",
+      "grammar": "attempt + to부정사 「~하려고 시도하다」",
+      "examples": [
+        {
+          "en": "Any attempt to model musical perception in a general way is filled with difficulties.",
+          "ko": "음악적 인식을 일반적인 방식으로 모형화하려는 어떤 시도든 어려움으로 가득 차 있다.",
+          "keyGroups": [
+            [
+              "음악",
+              "인식"
+            ],
+            [
+              "일반"
+            ],
+            [
+              "모형",
+              "모델"
+            ],
+            [
+              "시도"
+            ],
+            [
+              "어려움",
+              "가득"
+            ]
+          ]
+        },
+        {
+          "en": "The coach attempted to break a hard habit into small steps that students could repeat every day.",
+          "ko": "코치는 어려운 습관을 학생들이 매일 반복할 수 있는 작은 단계로 쪼개려고 시도했다.",
+          "keyGroups": [
+            [
+              "코치",
+              "습관"
+            ],
+            [
+              "작은",
+              "단계",
+              "쪼개",
+              "나누"
+            ],
+            [
+              "매일",
+              "반복"
+            ],
+            [
+              "시도"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
