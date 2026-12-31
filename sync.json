@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T13:35:00+09:00",
+  "updatedAt": "2026-12-31T13:43:00+09:00",
   "wrongWords": [
     "federal",
     "industrious",
@@ -127,6 +127,19 @@
         "부분적인"
       ],
       "hint": "형용사/부사 · peaceful(평화로운)과 구별!",
+      "source": "english-mate"
+    },
+    {
+      "word": "unfold",
+      "meaning": "펼치다, 전개되다",
+      "accept": [
+        "펼치다",
+        "펼쳐지다",
+        "전개되다",
+        "전개하다",
+        "드러나다"
+      ],
+      "hint": "동사 · fold(접다)의 반대!",
       "source": "english-mate"
     }
   ],
