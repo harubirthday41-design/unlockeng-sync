@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:45:00+09:00",
+  "updatedAt": "2027-01-02T13:40:52+09:00",
   "wrongWords": [
     "federal",
     "industrious",
@@ -15,14 +15,31 @@
     "inhibit",
     "prompting",
     "retrieval",
-    "essentially"
+    "essentially",
+    "captive",
+    "Mediterranean",
+    "swallow",
+    "retail",
+    "shoots",
+    "occasional",
+    "scarlet",
+    "physiological",
+    "sociosemantic"
   ],
   "wrongPhrases": [
     "turn out to be",
     "It is ~ that",
     "be meant to",
     "which I believe are",
-    "doesn't have to"
+    "doesn't have to",
+    "outweigh",
+    "uniformity",
+    "the preserve of a select few",
+    "force A to B",
+    "be substituted for",
+    "even if",
+    "as to",
+    "be succeeded by"
   ],
   "extraVocab": [
     {
@@ -227,6 +244,58 @@
       ],
       "hint": "부사 · especially(특히)와 구분하기!",
       "source": "english-mate-2506-36"
+    },
+    {
+      "word": "shoots",
+      "meaning": "새싹, 어린 싹",
+      "accept": [
+        "새싹",
+        "싹",
+        "어린 싹",
+        "어린싹",
+        "순"
+      ],
+      "hint": "명사 · shoot(싹, 순)의 복수형 (young shoots = 어린 새싹)",
+      "source": "english-mate-2506-36"
+    },
+    {
+      "word": "occasional",
+      "meaning": "이따금의, 가끔의",
+      "accept": [
+        "이따금의",
+        "이따금",
+        "가끔의",
+        "가끔",
+        "때때로의",
+        "간헐적인"
+      ],
+      "hint": "형용사 · occasionally(때때로)의 형용사형",
+      "source": "english-mate-2506-34"
+    },
+    {
+      "word": "scarlet",
+      "meaning": "진홍색(의), 선명한 빨강",
+      "accept": [
+        "진홍색",
+        "진홍색의",
+        "선홍색",
+        "선명한 빨강",
+        "진홍"
+      ],
+      "hint": "명사·형용사 · 보라색(purple) 아님! 선명한 빨강",
+      "source": "english-mate-2024-05-31"
+    },
+    {
+      "word": "physiological",
+      "meaning": "생리학적인, 생리적인",
+      "accept": [
+        "생리학적인",
+        "생리적인",
+        "생리학적",
+        "생리적"
+      ],
+      "hint": "형용사 · physical(물리적인)와 구별! 몸의 반응(심박수 등)",
+      "source": "english-mate-2024-05-40"
     }
   ],
   "extraPhrases": [
